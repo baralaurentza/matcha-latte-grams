@@ -31,6 +31,7 @@ RECIPE = (
 
 
 # Revision: honey in warm matcha, never cold milk, kept.
+# Second pass after running it: layering spoon kept, ratio bold.
 def main():
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
